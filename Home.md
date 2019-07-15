@@ -1,2 +1,2 @@
 Mouse in The House 2: Mice in The Hice is the long awaited sequel to the critically acclaimed 2018 game, Mouse in The House. The games were developed by Luka Tomic, who also did all of the art and wrote the story. Both of the games are endless runners, with a bit of over-the-top comedy added to the mix.
-![Cover art](https://github.com/lukatomicmmc/Mouse-in-The-House2-Mice-in-the-Hice/blob/master/cover%20art.jpg)
+![Cover art](https://github.com/lukatomicmmc/Mouse-in-The-House2-Mice-in-the-Hice/blob/master/cover%20art%20black.jpg)
