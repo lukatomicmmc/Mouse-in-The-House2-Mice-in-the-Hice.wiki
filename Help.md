@@ -12,4 +12,6 @@ If you wish to take a break from the game, you can hit the **Escape** key to pau
 
 ## **Helpful tips** ##
 
-Have you tried naming yourself Gerald?
+Have you tried naming yourself Gerald or ShadowVoid?
+
+Have you tried opening a portal to Mars?
